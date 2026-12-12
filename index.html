@@ -4,6 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Little Money Lab</title>
+<meta name="description" content="Big money news explained simply as short picture stories, for the US, Canada, India, China and the world. Just information. No advice. No predictions.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Little Money Lab">
+<meta property="og:title" content="Little Money Lab · Which region interests you?">
+<meta property="og:description" content="Big money news, explained simply as short picture stories. US, Canada, India, China and Global. Just information. No advice. No predictions.">
+<meta property="og:url" content="https://aijuniors.github.io/littlemoneylab/">
+<meta property="og:image" content="https://aijuniors.github.io/littlemoneylab/share/share-all.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Little Money Lab: Which region interests you? United States, Canada, India, China, Global, All regions">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Little Money Lab · Which region interests you?">
+<meta name="twitter:description" content="Big money news, explained simply as short picture stories.">
+<meta name="twitter:image" content="https://aijuniors.github.io/littlemoneylab/share/share-all.png">
 <meta name="claude:search" content="Little Money Lab: The World of Money, Little by Little. Explore. Discover. Understand. The world of money (rates, prices, money flows in the US, Canada, India and China) explained simply as picture stories for adults. Just information. No advice. No predictions.">
 
 
@@ -3413,6 +3426,8 @@ const MONTH_MODE=(()=>{const now=new Date();const pend=MO.weeks.filter(w=>{const
  return {weeks:nx,d:nx.length?'Nothing left this month, so here are the next 30 days.':'The next 30 days of the calendar arrive with the weekly update.'}})();
 const MONTH_PENDING=MONTH_MODE.weeks.flatMap(w=>w[2].map((x,i)=>Object.assign(calStory(x,w,i),{rg:x[0]})));
 let homeR=null;try{homeR=localStorage.getItem('mp-home')}catch(e){}
+/* shared region links: ?r=us|ca|in|cn|world|all opens with that region first (used by /us/, /india/ ... share pages) */
+try{const qr=new URLSearchParams(location.search).get('r');if(qr&&(qr==='all'||REG[qr])){homeR=qr;localStorage.setItem('mp-home',qr)}}catch(e){}
 const rRank=r=>r==null?9:r===homeR?0:r==='us'?1:r==='world'?2:3;
 const rgSort=L=>homeR&&homeR!=='all'?L.map((s,i)=>[s,i]).sort((a,b)=>rRank(a[0].rg)-rRank(b[0].rg)||a[1]-b[1]).map(x=>x[0]):L;
 const rgF=L=>regSel==='all'?rgSort(L):L.filter(s=>s.rg===regSel||s.rg==null);
