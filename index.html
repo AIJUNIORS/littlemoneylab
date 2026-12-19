@@ -2347,10 +2347,6 @@ src:[['Federal Reserve: FOMC meeting calendar','https://www.federalreserve.gov/m
 /* This month: what's coming. Dates checked 2026-12-13 against official calendars (Statistics Canada release schedule, MoSPI, BLS, BEA, ECB, Bank of England, Bank of Japan) and free previews. Forecasts are economists' guesses, not results. */
 window.MP_MONTH={label:'December 2026',src:['Statistics Canada: 2026 release schedule (official)','https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf'],
 weeks:[
-['Week of Dec 14','Rate decisions in Europe, Britain and Japan',[
-['world','ECB and Bank of England, Thu Dec 17','The ECB (2.50%) is widely expected to raise rates. UK prices held at 3.6% in November, and the Bank of England (4.00%) is expected to raise too.','Rate decisions'],
-['world','Bank of Japan, Fri Dec 18','The Bank of Japan (1.25%) is widely expected to raise rates; its Tankan survey showed big firms the most upbeat since at least 2004.','Rate decisions'],
-['ca','Canada shop sales (October), Fri Dec 18','Are Canadians still spending after two rate hikes?','Spending']]],
 ['Week of Dec 21','The Fed\'s favourite price gauge',[
 ['cn','China Loan Prime Rate, Mon Dec 21','Now 3.0% (1-year) and 3.5% (5-year). Will China make loans cheaper while others make them pricier?','Rate decisions'],
 ['us','US PCE inflation (November), Wed Dec 23','The measure the Fed watches most. Last reading 3.8%.','Prices'],
@@ -2986,16 +2982,16 @@ SAY['yr:'+id]=window.MP_YEARCAL.find(x=>x.id===id).flow+'.';});
    Year 'done' = 2026 turning points (each verified in the stories' sources). Decade 'soon' = open questions, framed as what to watch, never predictions.
    When dates pass: move items whose date has passed from soon to done (or drop them), and add the next ones. */
 window.MP_TWO={
-week:{soon:[['Thu, Dec 17','European Central Bank and Bank of England rate decisions (UK prices held at 3.6% on Dec 16)','world'],['Fri, Dec 18','Bank of Japan rate decision','world'],['Fri, Dec 18','Canada shop sales for October','ca']]},
+week:{soon:[['Mon, Dec 21','China Loan Prime Rate','cn'],['Wed, Dec 23','US PCE inflation for November','us'],['Wed, Dec 23','Canada GDP for October','ca']]},
 month:{},
 year:{done:[['March','War with Iran adds a "fear premium" to oil prices','world'],['Sep 16','The Fed raises rates for the first time in three years','us'],['Nov 3','US midterm elections: Democrats win Congress, taking over on Jan 3','us'],['Nov 12','India\'s October inflation hits 6.09%, above the RBI\'s 6% upper limit','in'],['Dec 4','RBI raises its repo rate by 0.50 to 6.00%','in'],['Dec 9','The Fed (4.00–4.25%) and the Bank of Canada (2.75%) both raise rates','us'],['Dec 9–10','China plans cheaper money for 2027','cn'],['Dec 11','US shutdown avoided; funding runs to March 19, 2027','us'],['Dec 11','Oil falls 6% as war fears ease','world'],['Dec 14','Canada\'s prices cool to 2.4%; India\'s stay hot at 6.17%','ca'],['Dec 15','India and the US agree an interim trade deal: extra US tariffs capped at 17%','in'],['Dec 15','The Dow wipes out its 2026 gains on rate and AI worries','us']],
- soon:[['Dec 17–18','Europe, Britain and Japan decide on rates','world'],['Dec 23','US PCE inflation, the Fed\'s favourite price gauge','us'],['Dec 23','Canada GDP for October','ca'],['Dec 25','Christmas: most markets closed','world'],['Dec 31','Last trading day of 2026','world']]},
+ soon:[['Dec 23','US PCE inflation, the Fed\'s favourite price gauge','us'],['Dec 23','Canada GDP for October','ca'],['Dec 25','Christmas: most markets closed','world'],['Dec 31','Last trading day of 2026','world']]},
 cycle:{soon:[['Mon, Dec 21','China Loan Prime Rate: will China keep easing?','cn'],['Wed, Dec 23','US PCE inflation: is the summer heat cooling?','us'],['Wed, Dec 23','Canada GDP: is growth slowing toward autumn?','ca'],['Jan 27','Bank of Canada decision and new outlook','ca']]},
 decade:{soon:[['Mar 19, 2027','Next US funding deadline: will another shutdown fight return?','us'],['2027','Will the new rate hikes bring prices back near 2%?','world'],['Early 2027','Will AI data-centre builders find the money they need?','us'],['2027','Will China\'s cheaper money get families spending again?','cn'],['2027–29','Will monthly SIP money keep cushioning Indian shares?','in'],['2027–29','Will trade walls go up or come down?','world']]}};
 
 </script>
 <script>
-/* This Week additions, checked 2026-12-16 (user: "check for major scheduled events and also the mega economic news of the region").
+/* This Week additions, checked 2026-12-18 (user: "check for major scheduled events and also the mega economic news of the region").
    Adds: India trade gap and Japan Tankan (Dec 14), US wholesale prices (Dec 15), US stocks wipe out 2026 gains (Dec 15), India–US interim trade deal (Dec 15), US shop sales (Dec 16).
    Loaded after gaps.js. Facts checked against the free sources listed. Patterns use "usually"/"may"; never advice. */
 (function(){
@@ -3215,6 +3211,84 @@ SH['ev:tankan']={p:[
 [{p:'leo_smile',pr:[['coins','¥ ↑?']]},'Japanese goods and trips may cost a bit more if the yen firms.'],
 [{p:'banker',pr:[['cal','18','DEC']]},'The Bank of Japan decision on Friday, December 18.']],
 end:'When Japan\'s rates rise, cheap-yen money usually heads home.'};
+
+/* ---- Europe and Japan raise rates, Britain holds (Dec 17-18; added 2026-12-18) ---- */
+const rbSrc=[['European Central Bank: monetary policy decisions (Dec 17, 2026)','https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html'],
+['Bank of England: interest rates and Bank Rate (Dec 17, 2026)','https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate'],
+['StockAnalysis: Bank of England holds rates at 4% as four members vote for an increase (Dec 17, 2026)','https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/'],
+['Babypips: BOJ hiked to 1.50% as expected (Dec 18, 2026)','https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18']];
+add({id:'eurjp',r:'world',date:'2026-12-18',kind:'Central bank decision',big:['2 of 3','Europe and Japan raised rates; Britain waited'],
+title:'Europe and Japan raised rates; Britain held at 4%',
+kid:'Two more big central banks made borrowing pricier because energy costs keep pushing prices up. Britain\'s bank waited, by one vote.',
+what:'Central banks set the basic price of borrowing. Raising it usually cools spending and, slowly, prices.',
+tale:[['around-the-world','Picture the world as one big town. Since March, energy has cost much more, and it is lasting longer than hoped.'],['vault','Thursday: Europe\'s central bank raised its rate by 0.25, to 2.75%. Its third rise this year.'],['conference-speaker','The same day, Britain\'s Bank of England kept its rate at 4%. The vote was 5 to 4: four members wanted a rise.'],['factory','Friday: the Bank of Japan raised its rate from 1.25% to 1.50%, the highest since 1995.'],['credit-card','Loans in Europe and Japan get a little pricier, so people and firms borrow a bit less.'],['in-thought','Britain\'s bank waits to see if energy costs spread into other prices first.']],
+board:[['Europe (ECB)','2.75%','Up 0.25; third rise in 2026'],['Britain (BoE)','4.00%','Held, 5 to 4 vote; UK prices up 3.6%'],['Japan (BoJ)','1.50%','Up 0.25, 7 to 2 vote; highest since 1995'],['Why','Energy shock since March','ECB sees prices up 3.1% in 2026 and 2027']],
+verdict:['Tighter money','hot'],
+chart:{type:'bars',title:'Rates after this week (%)',unit:'%',bars:[['Japan',1.5,'warm'],['Europe',2.75,'hot'],['Britain',4,'hot']]},
+flow:['Energy stays pricey','Prices rise faster than 2%','Central banks raise rates','Loans cost more','People borrow and spend less','Prices may cool slowly'],
+next:[['Britain','The Bank of England says a rise is still possible; it next decides in February.'],['Japan','The yen and whether Japan hikes again; no timing was given.'],['Energy','If energy prices ease, the pressure to raise rates may fade.']],
+story:['Europe and Japan raised rates this week; Britain held by one vote.','Energy costs keep pushing prices above the 2% goal.','Pricier loans usually cool spending, slowly.'],
+pics:['around-the-world','vault','factory'],src:rbSrc});
+A.eurjp=[
+['The hook',{p:'guide_point',pr:[['globe','Energy ↑']],say:'Bills keep coming!',bg:'#ffe08a'},"Energy has cost more since March, and it is lasting longer than hoped. Prices in Europe, Britain and Japan are running above the 2% goal."],
+['The trigger',{p:'banker_talk',pr:[['cal','17','DEC'],['dial','2.75%']],tag:'2.75%',bg:'#bfe6fb'},"Thursday, December 17: the ECB raised its deposit rate 0.25 to 2.75%. The Bank of England held at 4% in a 5 to 4 vote. Friday: the Bank of Japan raised its rate to 1.50%."],
+['Who moves money first',{p:['crowd_a','crowd_b'],pr:[['phone','€ £ ¥']],bg:'#ddd3ff'},"Banks and currency and bond traders, who reprice loans and savings within hours."],
+['Where the money goes',{p:'guide_explain',pr:[['flow','Loans|Savings']],bg:'#c9f1d9'},"Higher rates usually pull money from borrowing and spending toward savings, and can draw money into the currency that pays more."],
+['What rose, what fell',{p:'mei_think',pr:[['up','ECB 2.75%'],['up','BoJ 1.50%']],bg:'#ffd6bd'},"Europe's rate rose to 2.75% and Japan's to 1.50%. Britain stayed at 4%. The yen first rose about 0.4% against the dollar, then gave some back."],
+['Why it works this way',{p:'banker',pr:[['dial','2%']],bg:'#bfe6fb'},"Central banks raise rates when they fear energy costs will spread into all prices and wages. Pricier loans usually cool demand."],
+['What it means for you',{p:['leo_smile','mia_coffee'],pr:[['coins','Loans ↑']],bg:'#ffe08a'},"In Europe and Japan, new loans and mortgages may cost a bit more, and savings may pay a bit more."],
+['What to watch next',{p:'banker',pr:[['tag','Feb 2027']],bg:'#ddd3ff'},"Watch energy prices, the yen, and the Bank of England in February: it says a rise is still possible."],
+['Takeaway',{p:'mei_walk',pr:[['flow','Borrowing|Saving']],bg:'#c9f1d9'},"Follow the money: when rates rise, money usually moves from borrowing toward saving."]];
+H.eurjp=['Europe and Japan raise rates; Britain holds','Loans in Europe and Japan may cost a bit more; savings may pay a bit more.','Borrowing → saving'];
+SAY['ev:eurjp']="When rates rise, loans usually get pricier and savings pay a bit more, so money tends to move from borrowing toward saving.";
+SH['ev:eurjp']={p:[
+[{p:'banker_talk',pr:[['dial','2.75%']],say:'Up a little.'},'Europe raised its rate to 2.75%; Japan to 1.50%.','ECB · BoE · BoJ · Dec 17–18',['2 of 3','raised rates']],
+[{p:'guide_point',pr:[['dial','4%']]},'Britain held at 4%, but four of nine members wanted a rise.'],
+[{p:'mei_think',pr:[['globe','Energy ↑']]},'The reason: energy has cost more since March and is pushing prices up.'],
+[{p:'leo_smile',pr:[['coins','Loans ↑']]},'Loans in Europe and Japan may cost a bit more.'],
+[{p:'banker',pr:[['tag','Feb 2027']]},'Energy prices, the yen, and Britain in February.']],
+end:'When rates rise, money usually moves from borrowing toward saving.'};
+})();
+
+/* ---- Canada shop sales (October), Fri Dec 18. Checked 2026-12-19 against Statistics Canada. ---- */
+(function(){
+const W=window.MP_WEEK,A=window.MP_ARCS||(window.MP_ARCS={}),H=window.MP_HEAD||(window.MP_HEAD={}),S2=window.MP_SRC2||(window.MP_SRC2={}),SAY=window.MP_SAY||(window.MP_SAY={}),SH=window.MP_SHORT||(window.MP_SHORT={});
+if(!W)return;
+const add=e=>{if(!W.events.some(x=>x.id===e.id))W.events.push(e)};
+const caSrc=[['Statistics Canada, The Daily: Retail trade, October 2026 (Dec 18, 2026)','https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm'],
+['Forex Fundamentals: Canada retail sales calendar (forecast -1.5%)','https://forexfundamentals.com/economic-calendar/ca-retail-sales/2026-12-18']];
+add({id:'caretail',r:'ca',date:'2026-12-18',kind:'Data release',big:['−1.0%','Canada shop sales in October'],
+title:'Canada shop sales fall 1%, a little better than feared',
+kid:'Canadians spent less in October, mostly on cars, but the drop was smaller than economists expected.',
+what:'Retail sales count what Canadians spend in stores and online each month. Statistics Canada publishes them about seven weeks after the month ends.',
+tale:[['shopping-bags','Meet Mia in Toronto. After two rate hikes, she is thinking twice before big buys.'],['electric-car','In October, Canadians bought fewer cars: sales at car dealers fell 2.5%.'],['receipt','All shop sales fell 1.0% to $74.4 billion. Economists expected a bigger drop, 1.5%.'],['groceries','Without cars and gas, sales still fell 0.7%. Food and department stores sold less too.'],['calendar','An early estimate says November sales slipped another 0.2%.'],['in-thought','Spending is cooling, which is what higher rates usually aim for.']],
+board:[['All shop sales','−1.0%','Expected −1.5%; $74.4 billion'],['Core (no cars, no gas)','−0.7%','Food and department stores lower'],['Car dealers','−2.5%','Biggest drop'],['November (early estimate)','−0.2%','Unofficial, will be revised']],
+verdict:['Cooling','cool'],
+chart:{type:'bars',title:'October shop sales, change in a month',unit:'%',bars:[['Expected',-1.5,'cool'],['All',-1.0,'cool'],['Core',-0.7,'steady']]},
+flow:['Rates went up twice','Loans cost more','Fewer big buys like cars','Shop sales fall 1.0%','Price pressure may ease','Bank of Canada watches'],
+next:[['Canada GDP, Wed Dec 23','How fast the whole economy grew in October.'],['Holiday sales','November and December show how strong the season was.'],['Bank of Canada in January','Cooler spending is one thing it weighs before the next move.']],
+story:['Canadians spent 1% less in October, mostly on cars.','The drop was smaller than feared.','Cooler spending is usually what higher rates aim for.'],
+pics:['shopping-bags','electric-car','receipt'],src:caSrc});
+A.caretail=[
+['The hook',{p:'mia_coffee',pr:[['cart','Later?']],say:'Maybe next year.',bg:'#ffe08a'},"Meet Mia in Toronto. After two rate hikes, she is putting off a new car."],
+['The trigger',{p:'guide_point',pr:[['cal','18','DEC'],['cart','−1.0%']],tag:'−1.0%',bg:'#bfe6fb'},"Friday, December 18: Statistics Canada said shop sales fell 1.0% in October, to $74.4 billion. Economists expected a 1.5% drop."],
+['Who moves money first',{p:'mia_phone',pr:[['phone','Loans']],bg:'#ddd3ff'},"Car buyers first. When loans cost more, big buys paid with loans are usually the first to wait."],
+['Where the money goes',{p:'guide_explain',pr:[['flow','Car lots|Savings']],bg:'#c9f1d9'},"Money that would have gone to car lots and stores usually stays in bank accounts or pays down debt."],
+['What rose, what fell',{p:'mia_point',pr:[['down','Cars −2.5%'],['up','Gas +1.1%']],bg:'#ffd6bd'},"Car dealer sales fell 2.5%. Gas station sales rose 1.1%. Without cars and gas, sales fell 0.7%."],
+['Why it works this way',{p:'guide_explain',pr:[['dial','Rates']],bg:'#bfe6fb'},"Higher rates make borrowing pricier, so people usually buy fewer big things. Less spending can slowly ease price rises."],
+['What it means for you',{p:['mia_coffee','rose_coffee'],pr:[['jar','GIC rates']],bg:'#ffe08a'},"Slower spending may ease price pressure over time. For now, loans may stay pricey while savings and GICs may keep paying more."],
+['What to watch next',{p:'banker',pr:[['cal','23','DEC']],bg:'#ddd3ff'},"Watch Canada's October GDP (December 23), holiday sales, and the Bank of Canada in January."],
+['Takeaway',{p:'mia_walk',pr:[['flow','Shops|Savings']],bg:'#c9f1d9'},"Follow the money: when loans cost more, money usually waits in savings instead of going to big buys."]];
+H.caretail=['Canada shop sales fall 1%, less than feared','Spending is cooling after two rate hikes; savings and GICs may keep paying more.','Shops → savings'];
+S2.caretail=[['Statistics Canada, The Daily: Retail trade, October 2026','https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm']];
+SAY['ev:caretail']="With Canadians spending less after rate hikes, shares of shops may look less attractive, while savings and GICs may look more attractive.";
+SH['ev:caretail']={p:[
+[{p:'mia_coffee',pr:[['cart','−1.0%']],say:'Maybe next year.'},'Canada shop sales fell 1.0% in October, less than the 1.5% expected.','Canada shop sales report · Fri, Dec 18',['−1.0%','shop sales']],
+[{p:'mia_point',pr:[['car','Cars −2.5%']]},'Higher loan costs made people wait on big buys like cars.'],
+[{p:'guide_point',pr:[['flow','Shops|Savings']]},'Money may stay in savings or pay down debt instead.'],
+[{p:'rose_coffee',pr:[['jar','GIC rates']]},'Loans may stay pricey, while savings and GICs may keep paying more.'],
+[{p:'banker',pr:[['cal','23','DEC']]},'Canada GDP on Dec 23 and the Bank of Canada in January.']],
+end:'When loans cost more, money usually waits instead of buying big.'};
 })();
 
 </script>
