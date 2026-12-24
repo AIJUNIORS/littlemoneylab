@@ -2256,11 +2256,11 @@ window.MP_STORYX={
 
 </script>
 <script>
-/* Market Pulse: this week's key economic events, explained. Numbers checked against the linked sources on 2026-12-10 (Canada and India November prices added 2026-12-15; week re-checked 2026-12-16; week of Dec 21 set 2026-12-20; China loan rates added 2026-12-21). This Week shows events from MP_WEEK.from onward; older ones stay listed for This Month's "Already happened". New stories for the week of Dec 14 live in data/thisweek.js.
+/* Market Pulse: this week's key economic events, explained. Numbers checked against the linked sources on 2026-12-10 (Canada and India November prices added 2026-12-15; week re-checked 2026-12-16; week of Dec 21 set 2026-12-20; China loan rates added 2026-12-21; US consumer confidence added 2026-12-23; US PCE, Canada GDP and the US–China truce added 2026-12-24). This Week shows events from MP_WEEK.from onward; older ones stay listed for This Month's "Already happened". New stories for the week of Dec 14 live in data/thisweek.js.
    Each event: id, region, date, kind, title, kid (one-line explainer), what (what is this event), board [[label, value, note]],
    verdict, chart {type, ...}, flow (cause and effect), next (what can happen), story [3 sentences], pics [3], src [[name,url]] */
-window.MP_WEEK={label:'Week of December 21 to 25, 2026',from:'2026-12-21',checked:'2026-12-20',
-bigidea:'A short holiday week. China sets its loan rates on Monday, and on Wednesday the US shows its favourite price gauge and Canada shows how its economy did in October. Markets close for Christmas on Friday.',
+window.MP_WEEK={label:'Week of December 21 to 25, 2026',from:'2026-12-21',checked:'2026-12-24',
+bigidea:'A short holiday week with big news. US prices are still hot at 3.8%, Canada\'s economy grew 0.2% in October, and the US says its trade truce with China runs to July 10. Markets close for Christmas on Friday.',
 events:[
 {id:'fed',big:['4.00–4.25%','The new US rate, up 0.25'],tale:[["shopping", "Meet Leo in Chicago. All year his groceries, rent and car insurance kept getting pricier: about 3.8% more than last year."], ["conference-speaker", "The Fed is America's money manager. Its job is to keep price rises near 2%. 3.8% is too hot."], ["vault", "On Wednesday it turned the dial: borrowing now costs a quarter point more, 4.00 to 4.25%."], ["credit-card", "The next morning Leo's bank raised its prime rate from 7.00% to 7.25%. His credit card and car loan cost a little more."], ["savings", "Grandma Rose smiles: her savings account will pay her a bit more."], ["stability-ball", "Leo puts off buying a new car. When millions do the same, prices slowly cool. That is the plan."]],r:'us',date:'2026-12-09',kind:'Central bank decision',title:'The Fed raised interest rates by 0.25%',kid:"America's central bank made borrowing a bit more expensive to cool down prices that are rising too fast.",
 what:'Eight times a year, the Federal Reserve decides the basic cost of borrowing in America. Every bank loan, credit card and mortgage follows it up or down.',
@@ -2347,19 +2347,18 @@ src:[['Federal Reserve: FOMC meeting calendar','https://www.federalreserve.gov/m
 /* This month: what's coming. Dates checked 2026-12-13 against official calendars (Statistics Canada release schedule, MoSPI, BLS, BEA, ECB, Bank of England, Bank of Japan) and free previews. Forecasts are economists' guesses, not results. */
 window.MP_MONTH={label:'December 2026',src:['Statistics Canada: 2026 release schedule (official)','https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf'],
 weeks:[
-['Week of Dec 21','The Fed\'s favourite price gauge',[
-['us','US PCE inflation (November), Wed Dec 23','The price gauge the Fed watches most. October: 3.8% (core 3.3%). Forecasters expect core prices up about 0.2% in a month.','Prices'],
-['us','US growth, third estimate for July to September, Wed Dec 23','The last estimate was a strong 4.3% yearly pace.','Growth'],
-['ca','Canada GDP (October), Wed Dec 23','September shrank 0.3%; Statistics Canada\'s early guess for October is +0.2%.','Growth'],
+['Week of Dec 21','Markets rest for Christmas',[
 ['world','Christmas: US, Canada and India markets closed Fri Dec 25','US and Canadian markets close early on Dec 24. Thin holiday trading; the Santa Claus rally window opens.','Calendar']]],
 ['Week of Dec 28','Closing the year',[
 ['us','Fed meeting minutes, Wed Dec 30','The notes from the December 8–9 meeting: how many officials want more hikes?','Rate decisions'],
 ['cn','China PMI surveys (December), Thu Dec 31','Factory managers say if business is getting better or worse.','Growth'],
 ['world','Year end, Thu Dec 31','Funds tidy their books; tax-loss selling ends.','Calendar']]],
 ['January 2027','Looking ahead',[
-['cn','US–China trade truce ends, Sun Jan 10','Paused tariffs come back unless both sides extend the truce. US officials say they expect an extension.','Trade'],
+['ca','Planned US tariff rise on Canadian cars and steel, Fri Jan 1','The US president said in August that Canadian cars, parts and steel would face 50%; cars and parts pay 25% today. No official order had been filed as of mid-December, and talks go on, so the date could move.','Trade'],
 ['ca','Bank of Canada decision (Jan 27)','Next rate decision, with a new Monetary Policy Report.','Rate decisions'],
-['us','Fed meeting (late January)','The first decision of 2027. Futures price a high chance of another hike.','Rate decisions']]]]};
+['us','Fed meeting (late January)','The first decision of 2027. Futures price a high chance of another hike.','Rate decisions'],
+['us','US PCE inflation (December) and first look at autumn growth, Thu Jan 28','November prices were 3.8% higher than a year ago (core 3.4%).','Prices'],
+['ca','Canada GDP (November), Fri Jan 29','Statistics Canada\'s early guess is −0.1%, after +0.2% in October.','Growth']]]]};
 
 /* Seasonality add-ons */
 window.MP_SEASON={
@@ -2983,11 +2982,11 @@ SAY['yr:'+id]=window.MP_YEARCAL.find(x=>x.id===id).flow+'.';});
    Year 'done' = 2026 turning points (each verified in the stories' sources). Decade 'soon' = open questions, framed as what to watch, never predictions.
    When dates pass: move items whose date has passed from soon to done (or drop them), and add the next ones. */
 window.MP_TWO={
-week:{soon:[['Wed, Dec 23','US PCE inflation for November','us'],['Wed, Dec 23','US growth, third estimate for July to September','us'],['Wed, Dec 23','Canada GDP for October','ca'],['Thu, Dec 24','Tokyo prices for December; US and Canadian markets close early','world'],['Fri, Dec 25','Christmas: US, Canada and India markets closed','world']]},
+week:{soon:[['Thu, Dec 24','US and Canadian markets close early','world'],['Fri, Dec 25','Christmas: US, Canada and India markets closed; Tokyo prices for December','world']]},
 month:{},
-year:{done:[['March','War with Iran adds a "fear premium" to oil prices','world'],['Sep 16','The Fed raises rates for the first time in three years','us'],['Nov 3','US midterm elections: Democrats win Congress, taking over on Jan 3','us'],['Nov 12','India\'s October inflation hits 6.09%, above the RBI\'s 6% upper limit','in'],['Dec 4','RBI raises its repo rate by 0.50 to 6.00%','in'],['Dec 9','The Fed (4.00–4.25%) and the Bank of Canada (2.75%) both raise rates','us'],['Dec 9–10','China plans cheaper money for 2027','cn'],['Dec 11','US shutdown avoided; funding runs to March 19, 2027','us'],['Dec 11','Oil falls 6% as war fears ease','world'],['Dec 14','Canada\'s prices cool to 2.4%; India\'s stay hot at 6.17%','ca'],['Dec 15','India and the US agree an interim trade deal: extra US tariffs capped at 17%','in'],['Dec 15','The Dow wipes out its 2026 gains on rate and AI worries','us']],
- soon:[['Dec 23','US PCE inflation, the Fed\'s favourite price gauge','us'],['Dec 23','Canada GDP for October','ca'],['Dec 25','Christmas: most markets closed','world'],['Dec 30','Fed minutes from the December meeting','us'],['Dec 31','Last trading day of 2026','world']]},
-cycle:{soon:[['Wed, Dec 23','US PCE inflation: is the summer heat cooling?','us'],['Wed, Dec 23','Canada GDP: is growth slowing toward autumn?','ca'],['Jan 27','Bank of Canada decision and new outlook','ca']]},
+year:{done:[['March','War with Iran adds a "fear premium" to oil prices','world'],['Sep 16','The Fed raises rates for the first time in three years','us'],['Nov 3','US midterm elections: Democrats win Congress, taking over on Jan 3','us'],['Nov 12','India\'s October inflation hits 6.09%, above the RBI\'s 6% upper limit','in'],['Dec 4','RBI raises its repo rate by 0.50 to 6.00%','in'],['Dec 9','The Fed (4.00–4.25%) and the Bank of Canada (2.75%) both raise rates','us'],['Dec 9–10','China plans cheaper money for 2027','cn'],['Dec 11','US shutdown avoided; funding runs to March 19, 2027','us'],['Dec 11','Oil falls 6% as war fears ease','world'],['Dec 14','Canada\'s prices cool to 2.4%; India\'s stay hot at 6.17%','ca'],['Dec 15','India and the US agree an interim trade deal: extra US tariffs capped at 17%','in'],['Dec 15','The Dow wipes out its 2026 gains on rate and AI worries','us'],['Dec 23','The US says its trade truce with China is extended to July 10, 2027','cn']],
+ soon:[['Dec 25','Christmas: most markets closed','world'],['Dec 30','Fed minutes from the December meeting','us'],['Dec 31','Last trading day of 2026','world']]},
+cycle:{soon:[['Jan 27','Bank of Canada decision and new outlook','ca'],['Jan 28','US PCE inflation for December: is the heat cooling?','us'],['Jan 29','Canada GDP: did November really shrink?','ca']]},
 decade:{soon:[['Mar 19, 2027','Next US funding deadline: will another shutdown fight return?','us'],['2027','Will the new rate hikes bring prices back near 2%?','world'],['Early 2027','Will AI data-centre builders find the money they need?','us'],['2027','Will China\'s cheaper money get families spending again?','cn'],['2027–29','Will monthly SIP money keep cushioning Indian shares?','in'],['2027–29','Will trade walls go up or come down?','world']]}};
 
 </script>
@@ -3385,7 +3384,7 @@ board:[['Mon: China loan rates','3.0% / 3.5%','Expected unchanged, 19th month'],
 verdict:['Quiet but key','steady'],
 chart:{type:'bars',title:'Last readings (%)',unit:'%',bars:[['China 1-yr loan rate',3,'steady'],['US PCE prices',3.8,'hot'],['US growth pace',4.3,'warm']]},
 flow:['Three key numbers','Hot prices? More Fed hikes priced in','Cool prices? Hike bets ease','Loan and savings rates follow','Few traders, bigger swings','January decisions get clearer'],
-next:[['Fed minutes, Dec 30','How many Fed officials want more hikes.'],['China surveys, Dec 31','Whether factories are picking up.'],['Truce date, Jan 10','Whether the US–China tariff truce is extended.']],
+next:[['Fed minutes, Dec 30','How many Fed officials want more hikes.'],['China surveys, Dec 31','Whether factories are picking up.'],['Next PCE report, Jan 28','Whether US prices keep cooling.']],
 story:['Only three busy days before Christmas.','US prices and growth, and Canada\'s October growth, come out Wednesday.','Thin holiday trading can make moves bigger.'],
 pics:['events-calendar','receipt','snowman'],src:waSrc});
 A.wk21=[
@@ -3396,7 +3395,7 @@ A.wk21=[
 ['What rose, what fell',{p:'leo_phone',pr:[['up','10-yr 4.98%'],['up','S&P +3.3%']],bg:'#ffd6bd'},"Going in: last week US shares rose 3.3%, while the 10-year US bond rate climbed to 4.98%, a sign traders still expect tight money."],
 ['Why it works this way',{p:'banker',pr:[['dial','2%']],bg:'#bfe6fb'},"The Fed aims for 2%. Each price number tells traders whether more rate rises are likely."],
 ['What it means for you',{p:['leo_smile','mia_coffee'],pr:[['jar','Savings']],bg:'#ffe08a'},"If prices run hot, loans may stay pricey and savings may keep paying more. If they cool, the pressure on loan rates may ease."],
-['What to watch next',{p:'banker',pr:[['cal','30','DEC']],bg:'#ddd3ff'},"Then the Fed minutes on December 30 and the US–China truce date on January 10."],
+['What to watch next',{p:'banker',pr:[['cal','30','DEC']],bg:'#ddd3ff'},"Then the Fed minutes on December 30 and China's factory surveys on December 31."],
 ['Takeaway',{p:'rose_coffee',pr:[['flow','Numbers|Rates']],bg:'#c9f1d9'},"Follow the money: in a quiet week, a single price number can still decide where money goes."]];
 H.wk21=['Holiday week: three numbers to watch','Wednesday\'s US price gauge may decide whether loan rates keep rising.','Numbers → rates'];
 S2.wk21=[wrap,waSrc[0]];
@@ -3406,7 +3405,7 @@ SH['ev:wk21']={p:[
 [{p:'guide_point',pr:[['thermo','3.8%']]},'Wednesday: US PCE prices, US growth, and Canada\'s October GDP.'],
 [{p:'guide_explain',pr:[['flow','Shares|Savings']]},'Hot prices may push money toward savings; cooler ones back to shares.'],
 [{p:'leo_smile',pr:[['jar','Savings']]},'Loans may stay pricey if prices run hot.'],
-[{p:'banker',pr:[['cal','30','DEC']]},'Fed minutes on Dec 30 and the US–China truce on Jan 10.']],
+[{p:'banker',pr:[['cal','30','DEC']]},'Fed minutes on Dec 30 and China\'s factory surveys on Dec 31.']],
 end:'In a quiet week, one price number can still decide where money goes.'};
 })();
 
@@ -3426,7 +3425,7 @@ board:[['1-year loan rate','3.0%','Unchanged, guides most loans'],['5-year loan 
 verdict:['Steady','steady'],
 chart:{type:'bars',title:'Main policy rates now (%)',unit:'%',bars:[['China 1-yr loan rate',3,'steady'],['US Fed (top)',4.25,'hot'],['Bank of Canada',2.75,'warm'],['India repo',6,'hot']]},
 flow:['China prices barely rising','No need to brake','Loan rates stay at record lows','Gap with US rates stays wide','Money may favour US dollar savings','Yuan watched closely'],
-next:[['China factory surveys, Dec 31','Whether factories are picking up.'],['US–China truce date, Jan 10','Whether the tariff truce is extended.'],['Loan Prime Rate, Jan 20','Whether China starts the looser money it promised for 2027.']],
+next:[['China factory surveys, Dec 31','Whether factories are picking up.'],['US–China truce','The US says it now runs to July 10, 2027. Watch if China confirms.'],['Loan Prime Rate, Jan 20','Whether China starts the looser money it promised for 2027.']],
 story:['China kept its loan rates at 3.0% and 3.5% for a 19th month.','Others are raising rates; China\'s prices are barely rising.','A wide rate gap usually pulls some money toward higher-paying US savings.'],
 pics:['vault','houses','around-the-world'],src:lprSrc});
 A.cnlpr=[
@@ -3437,7 +3436,7 @@ A.cnlpr=[
 ['What rose, what fell',{p:'mei_think',pr:[['up','Prices +0.6%'],['down','Shop sales +0.5%']],bg:'#ffd6bd'},"Shop prices are up only 0.6% in a year and shop sales just 0.5%. Weak demand is why China is not braking like others."],
 ['Why it works this way',{p:'banker',pr:[['dial','Low']],bg:'#bfe6fb'},"Central banks raise rates when prices run hot and keep them low when prices are cool. China's prices are cool."],
 ['What it means for you',{p:['mei_smile','ravi_smile'],pr:[['jar','Loans cheap']],bg:'#ffe08a'},"In China, home and business loans stay cheap, while savings pay little. Elsewhere, the gap with China's low rates may keep the yuan in focus."],
-['What to watch next',{p:'banker',pr:[['cal','20','JAN']],bg:'#ddd3ff'},"Watch China's factory surveys on December 31, the US–China truce date on January 10, and the next loan rates on January 20."],
+['What to watch next',{p:'banker',pr:[['cal','20','JAN']],bg:'#ddd3ff'},"Watch China's factory surveys on December 31, whether China confirms the longer US trade truce, and the next loan rates on January 20."],
 ['Takeaway',{p:'mei_walk',pr:[['flow','Low rates|Higher rates']],bg:'#c9f1d9'},"Follow the money: when one country keeps rates low and others raise them, money usually leans toward the higher rate."]];
 H.cnlpr=['China keeps loan rates at 3.0% and 3.5%','Loans in China stay cheap while savings pay little; the gap with US rates stays wide.','Yuan → dollar'];
 S2.cnlpr=lprSrc.slice(0,1);
@@ -3447,8 +3446,253 @@ SH['ev:cnlpr']={p:[
 [{p:'mei_think',pr:[['up','Prices +0.6%']]},'Prices in China are barely rising, so there is no need to brake.'],
 [{p:'guide_explain',pr:[['flow','Yuan|Dollar']]},'With US rates higher, some money may lean toward the dollar.'],
 [{p:'mei_smile',pr:[['jar','Loans cheap']]},'Loans in China may stay cheap, while savings there pay little.'],
-[{p:'banker',pr:[['cal','20','JAN']]},'Factory surveys Dec 31, truce date Jan 10, next loan rates Jan 20.']],
+[{p:'banker',pr:[['cal','20','JAN']]},'Factory surveys Dec 31, next loan rates Jan 20.']],
 end:'Money usually leans toward the higher rate.'};
+})();
+
+/* ---- Added 2026-12-22: US Congress passes AI chip export bill (Mon Dec 21); India core industries for November (Mon Dec 21). ---- */
+(function(){
+const W=window.MP_WEEK,A=window.MP_ARCS||(window.MP_ARCS={}),H=window.MP_HEAD||(window.MP_HEAD={}),S2=window.MP_SRC2||(window.MP_SRC2={}),SAY=window.MP_SAY||(window.MP_SAY={}),SH=window.MP_SHORT||(window.MP_SHORT={});
+if(!W)return;
+const add=e=>{if(!W.events.some(x=>x.id===e.id))W.events.push(e)};
+
+/* ---- US chip export bill ---- */
+const cbSrc=[['PBS NewsHour: House passes bill to limit AI chip exports, following the Senate (Dec 21, 2026)','https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate'],
+['Al Jazeera: US House votes to tighten AI chip exports to China (Dec 21, 2026)','https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal'],
+['Benzinga: Congress passes China chip crackdown; EU and Dutch reaction','https://www.benzinga.com/markets/tech/26/12/64364146/chip-export-bill-china-eu-trump'],
+['Yahoo Finance: Stock market today, Dec 22, 2026','https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html'],
+['StockTitan: Stock market closing numbers, Dec 22, 2026','https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026'],
+['ABC News: President noncommittal on signing the chip bill (Dec 22, 2026)','https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170']];
+add({id:'chipbill',r:'us',date:'2026-12-21',kind:'Big trade news',big:['331–0','The House vote for tighter chip rules'],
+title:'US Congress votes to tighten AI chip sales to China',
+kid:'Both parts of Congress agreed, with nobody voting no, to make it harder for America\'s best computer chips to reach China. The bill now waits for the president\'s signature.',
+what:'Advanced chips are the brains of AI. An export rule decides which goods a company may sell to other countries. Tighter rules can mean fewer customers for chip makers, and slower supplies for the buyers.',
+tale:[['server-cluster','Meet Leo in Chicago. Like many savers, his retirement fund owns a slice of big chip companies.'],['public-speaking','On Sunday the US Senate passed a chip bill. On Monday, December 21, the House agreed, 331 to 0.'],['contract','The bill asks for licences to sell advanced AI chips to China, and for ways to track where certain chips end up.'],['around-the-world','China objected. Europe said it regrets that the rules also reach its own companies, which make chip-building machines.'],['going-downwards','Chip shares barely moved on Monday. On Tuesday, Nvidia closed 4.6% lower.'],['in-thought','Asked on Tuesday if he would sign, the president said only that he was looking at it. Until he does, it is a bill, not a law.']],
+board:[['House vote','331 to 0','Senate also passed it unanimously'],['Where it stands','Waiting for a signature','On Tuesday the president would not say if he will sign'],['Nvidia, Monday close','+0.16%','Little reaction at first'],['Nvidia, Tuesday close','−4.6%','Chip shares fell in Asia too']],
+verdict:['New tension','warm'],
+chart:{type:'bars',title:'Nvidia share move (%)',unit:'%',bars:[['Mon close',0.16,'steady'],['Tue close',-4.6,'cool']]},
+flow:['Congress tightens chip rules','Chip makers may sell less abroad','Traders trim chip shares','China objects','Truce talks may get harder','China\'s answer matters more'],
+next:[['The signature','Whether the president signs the bill, or sends it back.'],['China\'s answer','Beijing has objected. Any payback could touch other goods.'],['The trade truce','On December 23 the US said it will run to July 10, 2027.']],
+story:['Congress voted for tighter rules on selling AI chips to China.','Chip companies may lose some customers, so their shares wobbled.','The president still has to sign. The US says the trade truce now runs to July 10.'],
+pics:['server-cluster','contract','around-the-world'],src:cbSrc});
+A.chipbill=[
+['The hook',{p:'leo_phone',pr:[['phone','Chips']],say:'My fund owns those!',bg:'#ffe08a'},"Meet Leo in Chicago. His retirement fund, like many, owns shares of big chip companies."],
+['The trigger',{p:'guide_point',pr:[['cal','21','DEC'],['globe','US · China']],tag:'331–0',bg:'#bfe6fb'},"Monday, December 21: the House voted 331 to 0 to tighten AI chip sales to China. The Senate had already agreed. It now waits for the president's signature."],
+['Who moves money first',{p:['crowd_a','crowd_b'],pr:[['phone','Tech']],bg:'#ddd3ff'},"Traders in chip shares. They try to guess how many customers the chip makers could lose."],
+['Where the money goes',{p:'guide_explain',pr:[['flow','Chips|Elsewhere']],bg:'#c9f1d9'},"When a rule threatens sales, some money usually steps out of those shares and waits, or moves to companies the rule does not touch."],
+['What rose, what fell',{p:'leo_think',pr:[['down','S&P −0.4%'],['down','Nvidia −4.6%']],bg:'#ffd6bd'},"On Monday the S&P 500 still rose 0.7%. On Tuesday it slipped 0.4%, the tech-heavy Nasdaq fell 1.1% and Nvidia closed down 4.6%."],
+['Why it works this way',{p:'guide_explain',pr:[['factory','Chips']],bg:'#bfe6fb'},"A share price is a guess about future sales. If a big market gets harder to reach, the guess usually gets smaller."],
+['What it means for you',{p:['leo_smile','mei_smile'],pr:[['tag','Not law yet']],bg:'#ffe08a'},"Chip companies are a big part of many funds, so their swings can show up in retirement savings. Nothing changes in shops today."],
+['What to watch next',{p:'banker',pr:[['tag','Sign?']],bg:'#ddd3ff'},"Watch for the president's signature and China's response. The US says the tariff truce now runs to July 10, 2027."],
+['Takeaway',{p:'leo_walk',pr:[['flow','Rules|Prices']],bg:'#c9f1d9'},"Follow the money: when rules change who a company can sell to, its shares usually move before the rule even starts."]];
+H.chipbill=['Congress votes to tighten AI chip sales to China','Chip shares are in many funds, so their swings can show up in savings.','Chip shares → elsewhere'];
+S2.chipbill=[cbSrc[2],cbSrc[4],['Plus500: Wall Street rises ahead of Christmas (Dec 21, 2026)','https://us.plus500.com/en/newsandmarketinsights/oil-prices-wall-street-christmas-rally-2026']];
+SAY['ev:chipbill']="With tighter chip rules waiting for a signature, chip shares may look less attractive for a while, and savings and CDs may look a little more attractive.";
+SH['ev:chipbill']={p:[
+[{p:'leo_phone',pr:[['globe','US · China']],say:'What changed?'},'Congress voted to tighten AI chip sales to China.','US chip bill · Mon, Dec 21',['331–0','House vote']],
+[{p:'guide_point',pr:[['factory','Chips']]},'Lawmakers worry that America\'s best chips are reaching China despite the rules.'],
+[{p:'leo_think',pr:[['down','Nvidia −4.6%']]},'Some money may step out of chip shares.','Nvidia, Tuesday\'s close'],
+[{p:'leo_smile',pr:[['tag','Not law yet']]},'Funds that own chip companies may swing more than usual.'],
+[{p:'banker',pr:[['tag','Sign?']]},'The president\'s signature, and China\'s answer.']],
+end:'Share prices usually move before a new rule even starts.'};
+
+/* ---- India core industries, November ---- */
+const icSrc=[['The Tribune (ANI): India\'s core sector growth slows to 4.5% in November (Dec 21, 2026)','https://www.tribuneindia.com/news/business/indias-core-sector-growth-slows-to-4-5-in-november-as-fertiliser-cement-output-contracts'],
+['DD India: Core sector growth slows to 4.5% in November; electricity output rises 12.1%','https://ddindia.co.in/2026/12/core-sector-growth-slows-to-4-5-in-november-electricity-output-rises-12-1/']];
+add({id:'incore',r:'in',date:'2026-12-21',kind:'Data release',big:['+4.5%','India\'s core industries vs a year ago'],
+title:'India\'s big basic industries slow to 4.5% growth',
+kid:'India made more electricity, coal and steel than a year ago, but less cement and much less fertiliser. Growth cooled from 11.6% in October.',
+what:'Core industries make the basics everything else needs: electricity, coal, steel, cement, fuel and fertiliser. They are about 40% of India\'s factory output index, so they give an early hint about the wider economy.',
+tale:[['electricity','Meet Ravi in Pune. His shop needs power, his roof needs cement, and his farmer cousin needs fertiliser.'],['factory','Every month India counts how much of these basics it made.'],['going-up','In November the total was 4.5% higher than a year ago. Electricity did best, up 12.1%.'],['going-downwards','But that is much slower than October\'s 11.6%. Cement fell 3.2%.'],['farming','Fertiliser fell the most, down 20.5%, and natural gas fell 11.0%.'],['in-thought','One month can be bumpy. Since April, growth is 5.9%, better than 2.4% in the same months last year.']],
+board:[['Core output (Nov)','+4.5% a year','11.6% in October'],['Electricity','+12.1%','The strongest big mover'],['Fertiliser','−20.5%','The steepest fall'],['April to November','+5.9%','2.4% a year earlier']],
+verdict:['Slower, still growing','steady'],
+chart:{type:'bars',title:'November output vs a year ago',unit:'%',bars:[['Electricity',12.1,'hot'],['Steel',4.6,'steady'],['Cement',-3.2,'cool'],['Fertiliser',-20.5,'cool']]},
+flow:['Less fertiliser, gas and cement made','Core growth slows to 4.5%','Factory output may slow too','Traders check growth against rates','The RBI weighs growth and prices'],
+next:[['Factory output for November','The core numbers usually hint at the wider factory report that follows.'],['December prices, Jan 12','Whether inflation comes back under the RBI\'s 6% limit.'],['Next core numbers, Jan 20','Whether November was a bump or a slowdown.']],
+story:['India\'s basic industries grew 4.5% in November, down from 11.6%.','Electricity was strong, but fertiliser and cement shrank.','Since April, growth is still better than last year.'],
+pics:['electricity','factory','farming'],src:icSrc});
+A.incore=[
+['The hook',{p:'ravi_paper',pr:[['bill','Power']],say:'Who makes the basics?',bg:'#ffe08a'},"Meet Ravi in Pune. His shop runs on electricity, his roof is cement, and his cousin's farm needs fertiliser."],
+['The trigger',{p:'guide_point',pr:[['cal','21','DEC'],['factory','Basics']],tag:'+4.5%',bg:'#bfe6fb'},"Monday, December 21: India said its core industries made 4.5% more in November than a year ago. In October it was 11.6%."],
+['Who moves money first',{p:['crowd_a','crowd_b'],pr:[['phone','Shares']],bg:'#ddd3ff'},"Investors in steel, power and cement companies, who read these numbers as an early hint about orders and building."],
+['Where the money goes',{p:'guide_explain',pr:[['flow','Slow|Steady']],bg:'#c9f1d9'},"When growth cools, some money usually moves from building and factory companies toward steadier ones, like food and medicine makers."],
+['What rose, what fell',{p:'mei_think',pr:[['up','Power +12.1%'],['down','Fertiliser −20.5%']],bg:'#ffd6bd'},"Output of electricity rose 12.1%, coal 5.1% and steel 4.6%. Cement fell 3.2%, natural gas 11.0% and fertiliser 20.5%."],
+['Why it works this way',{p:'guide_explain',pr:[['factory','First step']],bg:'#bfe6fb'},"Basics come first. Before a house or a car is made, someone makes the cement, steel and power. So these numbers usually move early."],
+['What it means for you',{p:['ravi_smile','mia_coffee'],pr:[['bank','RBI']],bg:'#ffe08a'},"India is still growing, just less quickly. The RBI is fighting 6.17% inflation, so slower growth makes its choice about loan rates harder."],
+['What to watch next',{p:'banker',pr:[['cal','20','JAN']],bg:'#ddd3ff'},"Watch December prices on January 12, and the next core industry numbers on January 20."],
+['Takeaway',{p:'ravi_explain',pr:[['flow','Basics|Growth']],bg:'#c9f1d9'},"Follow the money: watch the basics first, because the rest of the economy usually follows them."]];
+H.incore=['India\'s basic industries slow to 4.5% growth','India is still growing, but the RBI\'s choice on loan rates gets harder.','Factories → steadier companies'];
+S2.incore=icSrc.slice(0,1);
+SAY['ev:incore']="With India's basic industries slowing, building and factory shares may look less attractive, while FDs may look more attractive.";
+SH['ev:incore']={p:[
+[{p:'ravi_paper',pr:[['factory','Basics']],say:'Slower?'},'India\'s basic industries grew 4.5% in November, down from 11.6%.','India core industries · Mon, Dec 21',['+4.5%','vs a year ago']],
+[{p:'guide_point',pr:[['down','Fertiliser −20.5%']]},'Fertiliser, gas and cement output shrank, while electricity jumped 12.1%.'],
+[{p:'guide_explain',pr:[['flow','Slow|Steady']]},'Some money may move from factory shares toward steadier companies.'],
+[{p:'ravi_smile',pr:[['bank','RBI']]},'India is still growing, but loan rates may stay high.'],
+[{p:'banker',pr:[['cal','20','JAN']]},'December prices on Jan 12, next core numbers on Jan 20.']],
+end:'Watch the basics first. The rest usually follows.'};
+})();
+
+/* ---- Added 2026-12-23: US consumer confidence for December (Tue Dec 22). ---- */
+(function(){
+const W=window.MP_WEEK,A=window.MP_ARCS||(window.MP_ARCS={}),H=window.MP_HEAD||(window.MP_HEAD={}),S2=window.MP_SRC2||(window.MP_SRC2={}),SAY=window.MP_SAY||(window.MP_SAY={}),SH=window.MP_SHORT||(window.MP_SHORT={});
+if(!W)return;
+const add=e=>{if(!W.events.some(x=>x.id===e.id))W.events.push(e)};
+const ccSrc=[['Axios: Consumer confidence tumbles in December (Dec 22, 2026)','https://axios.com/2026/12/22/consumer-confidence-index-independents'],
+['Babypips: Market recap, Dec 22, 2026','https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22'],
+['1Trader: US consumer confidence, December 2026','https://1trader.com/en/us-consumer-confidence-2026-12-22'],
+['StockTitan: Stock market closing numbers, Dec 22, 2026','https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026']];
+add({id:'usconf',r:'us',date:'2026-12-22',kind:'Data release',big:['92.2','US shoppers\' mood, down from 102.4'],
+title:'American shoppers feel gloomier before Christmas',
+kid:'A survey of American families fell about 10 points in December. Petrol is cheaper, but people worry about jobs, prices and higher loan rates.',
+what:'The consumer confidence index asks families how they feel about jobs, business and their own money. Shoppers drive most of the US economy, so their mood can hint at what they will spend next.',
+tale:[['customer-survey','Meet Leo in Chicago. A survey asks families like his: how do things feel, and how will they feel in six months?'],['going-downwards','In December the score fell to 92.2, from 102.4 in November. Forecasters expected a score above 100.'],['job-hunt','More people said jobs are hard to get. That worries families more than almost anything.'],['electric-car','Cheaper petrol helped a little, but it was not enough to lift the mood.'],['stock-prices','Falling shares, higher loan rates and stubborn prices also weighed on people.'],['in-thought','Feeling gloomy is not the same as spending less. In November, core shop sales still rose 0.7%.']],
+board:[['December score','92.2','102.4 in November; forecasts were above 100'],['How things feel now','119.9','Down from 132.8'],['The next six months','73.8','Down from 83.6'],['Prices expected in a year','+5.4%','A little less than 5.7% before']],
+verdict:['Weaker than expected','cool'],
+chart:{type:'bars',title:'Consumer confidence score',unit:' pts',bars:[['September',84.2,'cool'],['November',102.4,'hot'],['December',92.2,'warm']]},
+flow:['Jobs feel harder to find','Families feel less sure','Big purchases may wait','Shops may sell less','Companies may hire more slowly','The Fed weighs weak mood against high prices'],
+next:[['If the mood stays low','Families usually delay big buys first, such as cars and holidays.'],['If prices keep cooling','Paycheques stretch further, and the mood usually improves.'],['Next clue','The PCE price gauge and the US growth number are due on Wednesday, December 23.']],
+story:['American families feel less confident than in November.','They worry about jobs, prices and higher loan rates, even with cheaper petrol.','If they spend less, shops and companies may feel it next.'],
+pics:['customer-survey','job-hunt','shopping-bags'],src:ccSrc});
+A.usconf=[
+['The hook',{p:'leo_bill',pr:[['bill','Budget']],say:'New car, or wait?',bg:'#ffe08a'},"Meet Leo in Chicago. He wants a newer car, but he keeps asking himself if his job is safe."],
+['The trigger',{p:'guide_point',pr:[['cal','22','DEC'],['down','Mood']],tag:'92.2',bg:'#bfe6fb'},"Tuesday, December 22: a survey of American families fell to 92.2, from 102.4 in November. Forecasters expected a score above 100."],
+['Who moves money first',{p:['crowd_a','crowd_b'],pr:[['phone','Dollar']],bg:'#ddd3ff'},"Currency traders. The dollar had been rising that day, and it lost its small gain after the survey came out."],
+['Where the money goes',{p:'guide_explain',pr:[['flow','Wants|Savings']],bg:'#c9f1d9'},"When families feel unsure, some money usually moves from things they want, like cars and trips, to things they need and to savings."],
+['What rose, what fell',{p:'leo_think',pr:[['down','S&P −0.4%'],['up','Oil +3.3%']],bg:'#ffd6bd'},"The S&P 500 slipped 0.4% that day, mostly because chip shares fell. US oil rose about 3.3% after more ship attacks in the Gulf."],
+['Why it works this way',{p:'guide_explain',pr:[['shop','Shops']],bg:'#bfe6fb'},"One person's spending is another person's pay. If many families wait to buy, shops sell less and may hire fewer people."],
+['What it means for you',{p:['rose_coffee','leo_smile'],pr:[['tag','A feeling']],bg:'#ffe08a'},"This score is a feeling, not a bill. People sometimes say they are worried and still shop, so it is only one clue."],
+['What to watch next',{p:'banker',pr:[['cal','23','DEC']],bg:'#ddd3ff'},"Watch Wednesday's PCE prices and US growth number, then the Fed's meeting notes on December 30."],
+['Takeaway',{p:'leo_walk',pr:[['flow','Mood|Spending']],bg:'#c9f1d9'},"Follow the money: when people worry about jobs, big purchases usually wait first."]];
+H.usconf=['American shoppers feel gloomier before Christmas','Worried families usually delay big buys, which can slow shops and hiring.','Big purchases → savings'];
+S2.usconf=[ccSrc[1],ccSrc[3]];
+SAY['ev:usconf']="With families feeling less sure, shares of shops and car makers may look less attractive, while savings and CDs may look more attractive.";
+SH['ev:usconf']={p:[
+[{p:'leo_bill',pr:[['down','Mood']],say:'Buy or wait?'},'American families feel less confident than they did in November.','US consumer confidence · Tue, Dec 22',['92.2','was 102.4']],
+[{p:'guide_point',pr:[['tag','Jobs?']]},'People worry about jobs, prices and higher loan rates. Cheaper petrol helped only a little.'],
+[{p:'guide_explain',pr:[['flow','Wants|Savings']]},'Some money may move from big purchases to savings.'],
+[{p:'rose_coffee',pr:[['shop','Shops']]},'If many families wait, shops may sell less and hire more slowly.'],
+[{p:'banker',pr:[['cal','23','DEC']]},'PCE prices and US growth on Dec 23, Fed meeting notes on Dec 30.']],
+end:'When people worry about jobs, big purchases usually wait first.'};
+})();
+
+/* ---- Added 2026-12-24: US PCE prices and summer growth, Canada GDP, US–China truce extension (all Wed Dec 23). ---- */
+(function(){
+const W=window.MP_WEEK,A=window.MP_ARCS||(window.MP_ARCS={}),H=window.MP_HEAD||(window.MP_HEAD={}),S2=window.MP_SRC2||(window.MP_SRC2={}),SAY=window.MP_SAY||(window.MP_SAY={}),SH=window.MP_SHORT||(window.MP_SHORT={});
+if(!W)return;
+const add=e=>{if(!W.events.some(x=>x.id===e.id))W.events.push(e)};
+const recap=['Babypips: Market recap, Dec 23, 2026','https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23'];
+
+/* ---- US PCE prices, November, plus third GDP estimate ---- */
+const pceSrc=[['US Bureau of Economic Analysis: Personal Income and Outlays, November 2026 (official)','https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf'],
+['StockAnalysis: US third-quarter growth unrevised at 4.3% in third estimate','https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/'],recap];
+add({id:'uspce',r:'us',date:'2026-12-23',kind:'Data release',big:['3.8%','The Fed\'s favourite price gauge, vs a year ago'],
+title:'The Fed\'s favourite price gauge is still hot at 3.8%',
+kid:'US prices rose only 0.1% in November, but they are 3.8% higher than a year ago. Without food and energy, the yearly rise crept up to 3.4%.',
+what:'The PCE price index tracks what Americans really spend money on, from doctor visits to dinners out. The Fed uses it to judge its 2% goal. The core version leaves out food and energy, which jump around.',
+tale:[['receipt','Meet Leo in Chicago. The government adds up what families like his spend, and how much prices changed.'],['shopping','In November, prices rose just 0.1% in a month. That is a small step.'],['inflation','But over a whole year they rose 3.8%. The Fed wants about 2%.'],['going-up','Core prices, without food and energy, rose 3.4% in a year, up from 3.3% in October.'],['shopping-bags','Families kept buying. Spending rose 0.4%, faster than income, which rose 0.3%.'],['growth-chart','The same morning, the final look at summer growth stayed at a strong 4.3% yearly pace.']],
+board:[['Prices, yearly','3.8%','3.9% in October, after a revision'],['Core, yearly','3.4%','As expected; 3.3% in October'],['Core, monthly','+0.2%','A little below the 0.3% expected'],['US growth (Jul–Sep)','4.3% yearly pace','Third estimate, unchanged']],
+verdict:['Still hot','hot'],
+chart:{type:'bars',title:'Prices vs a year ago',unit:'%',bars:[['Goal',2,'goal'],['Core PCE',3.4,'hot'],['PCE',3.8,'hot']]},
+flow:['Families keep spending','The economy grows fast','Prices stay above the 2% goal','The Fed keeps its foot on the brake','Loan rates may stay high'],
+next:[['Fed minutes, Dec 30','How many officials wanted more rate rises at the December meeting.'],['If monthly prices stay calm','Small monthly steps usually pull the yearly number down over time.'],['Next PCE report, Jan 28','December prices, due the same day as the first look at autumn growth.']],
+story:['US prices rose just 0.1% in November.','Over a year they are still up 3.8%, far from the 2% goal.','People keep spending and the economy is strong, so loan rates may stay high.'],
+pics:['receipt','inflation','shopping-bags'],src:pceSrc});
+A.uspce=[
+['The hook',{p:'leo_bill',pr:[['bill','Total']],say:'Is it getting better?',bg:'#ffe08a'},"Meet Leo in Chicago. Petrol got cheaper, yet his monthly bills still look bigger than last year's."],
+['The trigger',{p:'guide_point',pr:[['cal','23','DEC'],['thermo','3.8%']],tag:'3.8%',bg:'#bfe6fb'},"Wednesday, December 23: the Fed's favourite price gauge rose 0.1% in November, and 3.8% over a year. Core prices rose 3.4% over a year."],
+['Who moves money first',{p:['crowd_a','crowd_b'],pr:[['phone','Rates']],bg:'#ddd3ff'},"Bond traders. They read each price report for hints about the Fed's next move on rates."],
+['Where the money goes',{p:'guide_explain',pr:[['flow','Shares|Savings']],bg:'#c9f1d9'},"When prices stay hot, money usually leans toward savings and short-term bonds, because rates may stay high for longer."],
+['What rose, what fell',{p:'leo_phone',pr:[['up','S&P +0.7%'],['down','Oil −3.7%']],bg:'#ffd6bd'},"The S&P 500 rose about 0.7% that day, and US oil fell about 3.7%. The 10-year US bond rate barely moved."],
+['Why it works this way',{p:'banker',pr:[['dial','2%']],bg:'#bfe6fb'},"When families keep spending and the economy grows fast, shops can keep raising prices. Higher loan rates are meant to slow that down."],
+['What it means for you',{p:['leo_smile','rose_coffee'],pr:[['jar','Savings']],bg:'#ffe08a'},"Loans and credit cards may stay pricey for longer. Savers may keep earning more, though 3.8% price rises eat into it."],
+['What to watch next',{p:'banker',pr:[['cal','30','DEC']],bg:'#ddd3ff'},"Watch the Fed's meeting notes on December 30, and the next PCE report on January 28."],
+['Takeaway',{p:'leo_walk',pr:[['flow','Prices|Rates']],bg:'#c9f1d9'},"Follow the money: while prices run above the goal, loan rates usually stay high, and savings keep pulling money in."]];
+H.uspce=['The Fed\'s favourite price gauge is still hot at 3.8%','Loans may stay pricey for longer, while savings may keep paying more.','Shares → savings'];
+S2.uspce=[recap];
+SAY['ev:uspce']="With US prices still rising faster than the goal, shares may look less attractive, while savings and CDs may look more attractive.";
+SH['ev:uspce']={p:[
+[{p:'leo_bill',pr:[['thermo','3.8%']],say:'Still hot?'},'US prices are 3.8% higher than a year ago.','US PCE prices · Wed, Dec 23',['3.8%','goal is 2%']],
+[{p:'guide_point',pr:[['shop','Shops']]},'Families kept spending, and the economy grew at a fast 4.3% pace in summer.'],
+[{p:'guide_explain',pr:[['flow','Shares|Savings']]},'Some money may lean toward savings while rates stay high.'],
+[{p:'leo_smile',pr:[['jar','Savings']]},'Loans may stay pricey. Savings may keep paying more.'],
+[{p:'banker',pr:[['cal','30','DEC']]},'Fed meeting notes on Dec 30, next PCE report on Jan 28.']],
+end:'One small monthly step is good news. The yearly number still has far to go.'};
+
+/* ---- Canada GDP, October ---- */
+const gdpSrc=[['Statistics Canada: Gross domestic product by industry, October 2026 (official)','https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm'],
+['BNN Bloomberg: Economy rebounds in October, but Q4 is tracking below the Bank of Canada\'s forecast','https://www.bnnbloomberg.ca/business/economics/2026/12/23/economy-rebounds-in-october-but-q4-is-tracking-below-bank-of-canadas-forecast/'],
+['Better Dwelling: Canadian GDP rises 0.2% on oil restarts before November flash dip','https://betterdwelling.com/canadian-gdp-rises-0-2-on-oil-restarts-before-november-flash-dip/'],recap];
+add({id:'cagdp',r:'ca',date:'2026-12-23',kind:'Data release',big:['+0.2%','Canada\'s economy in October'],
+title:'Canada\'s economy grew 0.2%, but shops had a weak month',
+kid:'Oil sites and factories got busy again in October, while shops sold less. An early guess says the economy shrank a little in November.',
+what:'GDP adds up everything a country makes and does, from oil and cars to haircuts and concerts. When it grows, there is usually more work and more pay to go around.',
+tale:[['growth-chart','Meet Mia in Toronto. Every month Canada measures how much the whole country made and did.'],['going-up','In October the total grew 0.2%, after shrinking 0.3% in September.'],['factory','Mining, oil and gas jumped 3.2%, the most since December 2020, as oil sites finished repairs. Factories made 1.3% more.'],['empty-cart','But shops did 1.3% less, with fewer cars and clothes sold. Wholesalers fell 1.9%.'],['going-downwards','The early guess for November is a small dip of 0.1%.'],['in-thought','Mia wonders: is this a real recovery, or just oil sites switching back on?']],
+board:[['October growth','+0.2%','As expected; September was −0.3%'],['Mining, oil and gas','+3.2%','Strongest since December 2020'],['Shops','−1.3%','Fewer cars and clothes sold'],['November early guess','−0.1%','Final number on January 29']],
+verdict:['As expected','steady'],
+chart:{type:'bars',title:'October vs September',unit:'%',bars:[['Mining, oil, gas',3.2,'hot'],['Factories',1.3,'warm'],['Shops',-1.3,'cool'],['Wholesale',-1.9,'cool']]},
+flow:['Oil sites finish repairs','Oil and factories bounce back','But families buy less','Total growth is a small 0.2%','The Bank of Canada has less reason to rush'],
+next:[['Bank of Canada, Jan 27','The next rate decision. Several bank economists expect no change.'],['November growth, Jan 29','Whether the early guess of −0.1% was right.'],['US tariffs','A planned US tariff rise on Canadian cars, dated January 1, has no signed order yet.']],
+story:['Canada\'s economy grew 0.2% in October, led by oil and factories.','Shops and wholesalers had a weak month.','An early guess says November shrank by 0.1%.'],
+pics:['growth-chart','factory','empty-cart'],src:gdpSrc});
+A.cagdp=[
+['The hook',{p:'mia_coffee',pr:[['cart','Quiet']],say:'Where is everyone?',bg:'#ffe08a'},"Meet Mia in Toronto. Her lemonade stands are open, but fewer shoppers walk by."],
+['The trigger',{p:'guide_point',pr:[['cal','23','DEC'],['up','+0.2%']],tag:'+0.2%',bg:'#bfe6fb'},"Wednesday, December 23: Canada said its economy grew 0.2% in October, after shrinking 0.3% in September."],
+['Who moves money first',{p:['crowd_a','crowd_b'],pr:[['phone','Rates']],bg:'#ddd3ff'},"Traders who guess the Bank of Canada's next step. Slow growth usually makes them expect fewer rate rises."],
+['Where the money goes',{p:'guide_explain',pr:[['flow','Shops|Oil']],bg:'#c9f1d9'},"In October, activity moved from shops toward oil sites and factories. When growth is this uneven, money usually becomes choosier too."],
+['What rose, what fell',{p:'mia_point',pr:[['up','Oil, gas +3.2%'],['down','Shops −1.3%']],bg:'#ffd6bd'},"Mining, oil and gas rose 3.2% and factories 1.3%. Shops fell 1.3% and wholesalers 1.9%. The Canadian dollar slipped about 0.1% against the US dollar."],
+['Why it works this way',{p:'guide_explain',pr:[['factory','Back on']],bg:'#bfe6fb'},"Oil sites had stopped for repairs. When they switch back on, the total jumps, even if families are still careful."],
+['What it means for you',{p:['mia_coffee','rose_coffee'],pr:[['bank','Bank of Canada']],bg:'#ffe08a'},"With growth this slow, the Bank of Canada may feel less need to raise rates again. Loan payments may get a rest."],
+['What to watch next',{p:'banker',pr:[['cal','27','JAN']],bg:'#ddd3ff'},"Watch the Bank of Canada on January 27, and November's growth number on January 29."],
+['Takeaway',{p:'mia_walk',pr:[['flow','Growth|Rates']],bg:'#c9f1d9'},"Follow the money: look at who is growing, not only the total. Slow growth usually takes pressure off loan rates."]];
+H.cagdp=['Canada\'s economy grew 0.2%, but shops had a weak month','Slow growth may give the Bank of Canada less reason to raise loan rates.','Shops → oil and factories'];
+S2.cagdp=[recap];
+SAY['ev:cagdp']="With slow growth, new GICs may pay a little less later on, while shares may look more attractive if loan rates stop rising.";
+SH['ev:cagdp']={p:[
+[{p:'mia_coffee',pr:[['up','+0.2%']],say:'Growing again?'},'Canada\'s economy grew 0.2% in October.','Canada GDP · Wed, Dec 23',['+0.2%','after −0.3%']],
+[{p:'guide_point',pr:[['factory','Back on']]},'Oil sites finished repairs and factories got busier, but shops sold less.'],
+[{p:'guide_explain',pr:[['flow','Shops|Oil']]},'Activity moved from shops toward oil and factories.'],
+[{p:'mia_point',pr:[['bank','Rates']]},'Slow growth may mean less pressure for higher loan rates.'],
+[{p:'banker',pr:[['cal','27','JAN']]},'Bank of Canada on Jan 27, November growth on Jan 29.']],
+end:'Look at who is growing, not only the total.'};
+
+/* ---- US–China truce extended ---- */
+const trSrc=[['ClickOnDetroit: US and China agree to extend their trade truce for 6 months (Dec 23, 2026)','https://www.clickondetroit.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/'],
+['Open: US–China trade truce extended, explained','https://openthemagazine.com/world/explained-us-china-trade-truce-extended-can-chinas-rare-earths-trump-americas-ai-chips'],
+['The National: US and China extend trade truce for further six months (Dec 24, 2026)','https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/'],
+['MyMixFM: Trade truce lends Christmas lift to stocks','https://mymixfm.com/2026/12/23/us-china-trade-truce-lends-christmas-lift-to-stocks/']];
+add({id:'truce',r:'world',date:'2026-12-23',kind:'Big trade news',big:['July 10','The new end date for the trade truce'],
+title:'US says its trade truce with China gets six more months',
+kid:'The two biggest economies were due to end their tariff truce on January 10. The US now says it runs to July 10, 2027. China had not confirmed the date when these reports came out.',
+what:'A tariff is a tax on goods from another country. In a trade truce, both sides agree to keep those taxes lower and keep key goods moving, while they go on talking.',
+tale:[['container-ship','Meet Mei in Shanghai. Her company ships phones to America and buys chips designed there.'],['warning','In early 2025, US tariffs on Chinese goods climbed as high as 145%. Trade between the two got very hard.'],['handshake-deal','Later that year they agreed a truce. It was due to end on January 10.'],['calendar','On Wednesday, December 23, US officials said it will run six more months, to July 10, 2027.'],['confidential-letter','Two things are unsettled. China had not confirmed the date, and it is reported to be weighing new limits on rare earths, metals used in cars and electronics.'],['in-thought','Mei can plan her spring orders. But six months is a pause, not a peace deal.']],
+board:[['New end date','July 10, 2027','It was January 10'],['Who announced it','US Treasury and trade chiefs','China had not confirmed the date'],['Peak US tariffs','145%','Early 2025, before the truce'],['Still open','US chip bill','Passed by Congress, not signed yet']],
+verdict:['Calmer, not settled','steady'],
+chart:{type:'bars',title:'Shares after the news, Dec 24',unit:'%',bars:[['Taiwan',1.5,'warm'],['Japan',0.5,'steady'],['South Korea',0.5,'steady'],['Lynas (rare earths)',-3.4,'cool']]},
+flow:['Truce gets six more months','Tariffs do not jump in January','Companies keep ordering and shipping','Traders relax a little','Chips and rare earths stay the sore spots'],
+next:[['China\'s confirmation','Whether Beijing confirms the July date.'],['The chip bill','Whether the president signs it, and how China answers.'],['Rare earths','Any new Chinese limits could hit car and electronics makers.']],
+story:['The US says its trade truce with China will last until July 10.','So tariffs should not jump in January, and companies can plan.','Chips and rare earths are still being argued over.'],
+pics:['container-ship','handshake-deal','calendar'],src:trSrc});
+A.truce=[
+['The hook',{p:'mei_phone',pr:[['globe','US · China']],say:'Can I order now?',bg:'#ffe08a'},"Meet Mei in Shanghai. She has been waiting to place spring orders, in case tariffs jumped in January."],
+['The trigger',{p:'guide_point',pr:[['cal','23','DEC'],['globe','Truce']],tag:'To July 10',bg:'#bfe6fb'},"Wednesday, December 23: US officials said the trade truce with China will run six more months, to July 10, 2027. It was due to end January 10."],
+['Who moves money first',{p:['crowd_a','crowd_b'],pr:[['phone','Asia']],bg:'#ddd3ff'},"Traders in Asia, whose markets opened first after the news. Companies that ship goods come next."],
+['Where the money goes',{p:'guide_explain',pr:[['flow','Waiting|Orders']],bg:'#c9f1d9'},"When a tariff date moves away, money that was waiting usually goes back into orders, shipping and factory shares."],
+['What rose, what fell',{p:'mei_smile',pr:[['up','Taiwan +1.5%'],['down','Lynas −3.4%']],bg:'#ffd6bd'},"On December 24, Taiwan's shares rose 1.5%, and Japan's and South Korea's about 0.5%. Lynas, a rare earths company outside China, fell 3.4%."],
+['Why it works this way',{p:'guide_explain',pr:[['tag','Tariff']],bg:'#bfe6fb'},"Firms dislike surprises more than bad news. With a later date, they can plan. Rivals of China's rare earths lose a little of their edge."],
+['What it means for you',{p:['mei_smile','leo_smile'],pr:[['cart','Prices']],bg:'#ffe08a'},"Goods made in China are less likely to get a sudden extra tax this winter. That may help keep prices of phones and toys steadier."],
+['What to watch next',{p:'banker',pr:[['cal','10','JUL']],bg:'#ddd3ff'},"Watch if China confirms the date, what happens to the US chip bill, any new rare earth limits, and then July 10."],
+['Takeaway',{p:'mei_walk',pr:[['flow','Calm|Trade']],bg:'#c9f1d9'},"Follow the money: when a deadline moves back, trade usually breathes out, until the next date gets close."]];
+H.truce=['US says its trade truce with China gets six more months','A sudden January tariff jump on Chinese goods now looks less likely.','Waiting → orders'];
+S2.truce=[trSrc[3]];
+SAY['ev:truce']="With less tariff worry, shares of companies that trade with China may look more attractive, while safe savings may look a little less attractive.";
+SH['ev:truce']={p:[
+[{p:'mei_phone',pr:[['globe','US · China']],say:'More time?'},'The US says its trade truce with China gets six more months.','US–China truce · Wed, Dec 23',['July 10','new end date']],
+[{p:'guide_point',pr:[['tag','Tariffs']]},'It was due to end January 10. Leaders met last week and kept talking.'],
+[{p:'guide_explain',pr:[['flow','Waiting|Orders']]},'Money that was waiting may go back into orders and shipping.'],
+[{p:'mei_smile',pr:[['cart','Prices']]},'A sudden January price jump on Chinese goods looks less likely.'],
+[{p:'banker',pr:[['cal','10','JUL']]},'China\'s confirmation, the US chip bill, and rare earth limits.']],
+end:'A truce is a pause. The arguing has not finished.'};
 })();
 
 </script>
